@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Logo de Guillermo Chavez Lara, abogado">
+<circle cx="100" cy="100" r="97" fill="#12362c"/>
+<g fill="none" stroke="#c9a35c"><circle cx="100" cy="100" r="91" stroke-width="3"/><circle cx="100" cy="100" r="83" stroke-width="1"/>
+<path stroke-width="3" stroke-linecap="round" d="M100 38v44M82 84h36M62 50q38-12 76 0M62 50 49 78M62 50l13 28M138 50l-13 28M138 50l13 28M49 78q13 14 26 0zM125 78q13 14 26 0z"/></g>
+<g fill="#f1efe6" font-family="Georgia,serif" text-anchor="middle"><text x="100" y="132" font-size="38" letter-spacing="3">GCL</text><text x="100" y="158" font-size="15" fill="#c9a35c">Abogado</text></g>
+</svg>
